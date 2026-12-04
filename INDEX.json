@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+  "seal": "OMEGA-000001007",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T10:33:05Z",
+  "sealed_merkle_root": "ffb7d4c0d05c249c903c194a31e643fad6bb734040955c601a7dcc341c20dd31",
+  "root_matches": true,
+  "study_verdict": "OPEN_ENDED_LINEAGE_SUPPORTED"
+ }
+]
